@@ -66,7 +66,7 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
       <img src="/assets/icons/alamy-supertagger.png" alt="Alamy Supertagger icon" class="tool-icon" width="56" height="56">
       <div class="tool-title-wrap">
         <h3 class="tool-title">
-          <a href="https://chromewebstore.google.com/detail/alamy-supertagger-csv-aut/jfdfhcpmfeamolnbibjdoehepbopihlm" target="_blank" rel="noopener noreferrer">Alamy Supertagger &amp; CSV Autofill</a>
+          <a href="https://vision.artushfoto.eu/docs/alamy-supertagger.html" target="_blank" rel="noopener noreferrer">Alamy Supertagger &amp; CSV Autofill</a>
         </h3>
         <div class="tool-badges">
           <span class="badge badge-platform">Chrome / Edge / Brave</span>
@@ -86,8 +86,8 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
       <li>Supports single selection, full batch processing &amp; Dry Run mode</li>
     </ul>
     <div class="tool-actions">
-      <a href="https://chromewebstore.google.com/detail/alamy-supertagger-csv-aut/jfdfhcpmfeamolnbibjdoehepbopihlm" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-primary">Chrome Web Store ↗</a>
-      <a href="https://vision.artushfoto.eu/docs/alamy-supertagger.html" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-secondary">User Guide</a>
+      <a href="https://vision.artushfoto.eu/docs/alamy-supertagger.html" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-primary">Visit Website ↗</a>
+      <a href="https://chromewebstore.google.com/detail/alamy-supertagger-csv-aut/jfdfhcpmfeamolnbibjdoehepbopihlm" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-green">Chrome Web Store</a>
     </div>
   </article>
 

@@ -7,7 +7,7 @@ Official software portal hosted at **[software.artushfoto.eu](https://software.a
 | Tool | Category | Platform | Product Link |
 | :--- | :--- | :--- | :--- |
 | **ArtushVision AI** | Microstock & Photo | Windows (64-bit) | [vision.artushfoto.eu](https://vision.artushfoto.eu) |
-| **Alamy Supertagger & CSV Autofill** | Microstock & Photo | Chrome / Edge / Brave | [Chrome Web Store](https://chromewebstore.google.com/detail/alamy-supertagger-csv-aut/jfdfhcpmfeamolnbibjdoehepbopihlm) |
+| **Alamy Supertagger & CSV Autofill** | Microstock & Photo | Chrome / Edge / Brave | [Product Page](https://vision.artushfoto.eu/docs/alamy-supertagger.html) · [Chrome Web Store](https://chromewebstore.google.com/detail/alamy-supertagger-csv-aut/jfdfhcpmfeamolnbibjdoehepbopihlm) |
 | **ArtushMug Bridge** | Microstock & Photo | Windows Desktop | [mugbridge.artushfoto.eu](https://mugbridge.artushfoto.eu) |
 | **Artush GPX Tracker** | Travel & Mobile | Android | [tracker.artushfoto.eu](https://tracker.artushfoto.eu) |
 | **Artush TripMoney Converter** | Travel & Mobile | Android | Product page coming soon |
