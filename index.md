@@ -96,7 +96,9 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
     <div class="tool-card-top">
       <img src="/assets/icons/artushmug-bridge.svg" alt="ArtushMug Bridge icon" class="tool-icon" width="56" height="56">
       <div class="tool-title-wrap">
-        <h3 class="tool-title">ArtushMug Bridge</h3>
+        <h3 class="tool-title">
+          <a href="https://mugbridge.artushfoto.eu" target="_blank" rel="noopener noreferrer">ArtushMug Bridge</a>
+        </h3>
         <div class="tool-badges">
           <span class="badge badge-platform">Windows Desktop</span>
           <span class="badge badge-free">Free Utility</span>
@@ -115,8 +117,8 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
       <li>Secure OAuth 1.0a authentication &amp; bilingual EN/CZ interface</li>
     </ul>
     <div class="tool-actions">
-      <span class="tool-status-note">Product page coming soon</span>
-      <a href="mailto:support@artushfoto.eu?subject=ArtushMug%20Bridge" class="tool-btn tool-btn-secondary">Contact Support</a>
+      <a href="https://mugbridge.artushfoto.eu" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-primary">Visit Website ↗</a>
+      <a href="mailto:support@artushfoto.eu?subject=ArtushMug%20Bridge" class="tool-btn tool-btn-secondary">Support</a>
     </div>
   </article>
 
