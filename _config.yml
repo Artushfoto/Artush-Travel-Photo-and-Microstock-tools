@@ -20,6 +20,7 @@ exclude:
   - node_modules/
   - vendor/
   - .github/
+  - _local_preview/
   - README.md
 
 google_analytics: "G-KCZWMGZFJ5"
