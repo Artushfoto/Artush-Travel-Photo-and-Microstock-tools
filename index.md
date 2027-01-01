@@ -30,7 +30,7 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
 <section class="hub-grid" aria-label="Artush software catalog">
 
   <!-- 1. ArtushVision AI -->
-  <article class="tool-card is-featured" data-category="microstock">
+  <article id="artushvision-ai" class="tool-card is-featured" data-category="microstock">
     <div class="tool-card-top">
       <img src="/assets/icons/artushvision-ai.svg" alt="ArtushVision AI icon" class="tool-icon" width="56" height="56">
       <div class="tool-title-wrap">
@@ -43,6 +43,9 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
         </div>
       </div>
     </div>
+    <p class="tool-purpose">
+      <strong>What it's for:</strong> Automating photo &amp; video keywording, SEO optimization, GPS geotagging, and batch FTP uploads to microstock agencies — or privately organizing personal archives offline.
+    </p>
     <p class="tool-desc">
       Flagship AI-powered metadata workstation for microstock photographers and private photo archives. Run 100% offline with local Ollama models or connect to OpenRouter Cloud AI with full cost control.
     </p>
@@ -54,12 +57,11 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
     <div class="tool-actions">
       <a href="https://vision.artushfoto.eu" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-primary">Visit Website ↗</a>
       <a href="https://vision.artushfoto.eu/docs/download-purchase.html" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-green">Download</a>
-      <a href="https://github.com/Artushfoto/ArtushVision-AI" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-secondary">GitHub</a>
     </div>
   </article>
 
   <!-- 2. Alamy Supertagger & CSV Autofill -->
-  <article class="tool-card" data-category="microstock">
+  <article id="alamy-supertagger" class="tool-card" data-category="microstock">
     <div class="tool-card-top">
       <img src="/assets/icons/alamy-supertagger.png" alt="Alamy Supertagger icon" class="tool-icon" width="56" height="56">
       <div class="tool-title-wrap">
@@ -72,8 +74,11 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
         </div>
       </div>
     </div>
+    <p class="tool-purpose">
+      <strong>What it's for:</strong> Eliminating tedious manual clicking in Alamy Image Manager by automatically filling metadata, categories, and the top 10 Supertags from a CSV file in seconds.
+    </p>
     <p class="tool-desc">
-      Manifest V3 browser extension with an integrated Side Panel that automates Alamy Image Manager tagging directly from ArtushVision AI or universal CSV spreadsheets.
+      Manifest V3 browser extension with an integrated Side Panel that works seamlessly with ArtushVision AI exports or any standard CSV spreadsheet.
     </p>
     <ul class="tool-features">
       <li>Automatically marks the top 10 priority Supertags per image</li>
@@ -83,26 +88,26 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
     <div class="tool-actions">
       <a href="https://chromewebstore.google.com/detail/alamy-supertagger-csv-aut/jfdfhcpmfeamolnbibjdoehepbopihlm" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-primary">Chrome Web Store ↗</a>
       <a href="https://vision.artushfoto.eu/docs/alamy-supertagger.html" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-secondary">User Guide</a>
-      <a href="https://github.com/Artushfoto/ALAMY_supertagger" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-secondary">GitHub</a>
     </div>
   </article>
 
   <!-- 3. ArtushMug Bridge -->
-  <article class="tool-card" data-category="microstock">
+  <article id="artushmug-bridge" class="tool-card" data-category="microstock">
     <div class="tool-card-top">
       <img src="/assets/icons/artushmug-bridge.svg" alt="ArtushMug Bridge icon" class="tool-icon" width="56" height="56">
       <div class="tool-title-wrap">
-        <h3 class="tool-title">
-          <a href="https://github.com/Artushfoto/ArtushMug-Bridge" target="_blank" rel="noopener noreferrer">ArtushMug Bridge</a>
-        </h3>
+        <h3 class="tool-title">ArtushMug Bridge</h3>
         <div class="tool-badges">
           <span class="badge badge-platform">Windows Desktop</span>
-          <span class="badge badge-free">Open Source</span>
+          <span class="badge badge-free">Free Utility</span>
         </div>
       </div>
     </div>
+    <p class="tool-purpose">
+      <strong>What it's for:</strong> Keeping keywords, titles, and captions in sync between your local photo archive and your online SmugMug galleries without re-uploading original image files.
+    </p>
     <p class="tool-desc">
-      Desktop synchronizer for bidirectional photo metadata management between local hard drives and SmugMug web galleries using ExifTool and SmugMug REST API v2.
+      Desktop synchronizer for bidirectional photo metadata management powered by ExifTool and the official SmugMug REST API v2 with visual difference detection.
     </p>
     <ul class="tool-features">
       <li>Compares local EXIF/IPTC/XMP tags against online SmugMug albums</li>
@@ -110,12 +115,13 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
       <li>Secure OAuth 1.0a authentication &amp; bilingual EN/CZ interface</li>
     </ul>
     <div class="tool-actions">
-      <a href="https://github.com/Artushfoto/ArtushMug-Bridge" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-primary">GitHub Repository ↗</a>
+      <span class="tool-status-note">Product page coming soon</span>
+      <a href="mailto:support@artushfoto.eu?subject=ArtushMug%20Bridge" class="tool-btn tool-btn-secondary">Contact Support</a>
     </div>
   </article>
 
   <!-- 4. Artush GPX Tracker -->
-  <article class="tool-card" data-category="travel">
+  <article id="artush-gpx-tracker" class="tool-card" data-category="travel">
     <div class="tool-card-top">
       <img src="/assets/icons/artush-gpx-tracker.svg" alt="Artush GPX Tracker icon" class="tool-icon" width="56" height="56">
       <div class="tool-title-wrap">
@@ -128,8 +134,11 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
         </div>
       </div>
     </div>
+    <p class="tool-purpose">
+      <strong>What it's for:</strong> Recording accurate GPS routes on your phone while shooting with a DSLR or mirrorless camera, so you can automatically geotag your photos back at your PC.
+    </p>
     <p class="tool-desc">
-      Lightweight, ad-free Android GPS logger engineered specifically for photographers. Records rock-solid UTC GPX 1.1 tracks for ArtushVision AI, Lightroom, and any GPX geotagger.
+      Lightweight, ad-free Android GPS logger engineered specifically for photographers. Exports standard UTC GPX 1.1 files compatible with ArtushVision AI, Lightroom, and Zoner.
     </p>
     <ul class="tool-features">
       <li>Strict ISO-8601 UTC timestamps &amp; stationary logging (0 m threshold)</li>
@@ -139,26 +148,26 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
     <div class="tool-actions">
       <a href="https://tracker.artushfoto.eu" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-primary">Visit Website ↗</a>
       <a href="https://play.google.com/apps/testing/com.artush.gpxtracker" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-green">Google Play</a>
-      <a href="https://github.com/Artushfoto/ArtushGPXTracker_CODE" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-secondary">GitHub</a>
     </div>
   </article>
 
   <!-- 5. Artush TripMoney Converter -->
-  <article class="tool-card" data-category="travel">
+  <article id="artush-tripmoney-converter" class="tool-card" data-category="travel">
     <div class="tool-card-top">
       <img src="/assets/icons/artush-tripmoney.svg" alt="Artush TripMoney Converter icon" class="tool-icon" width="56" height="56">
       <div class="tool-title-wrap">
-        <h3 class="tool-title">
-          <a href="https://github.com/Artushfoto/Artush-TripMoney-Converter" target="_blank" rel="noopener noreferrer">Artush TripMoney Converter</a>
-        </h3>
+        <h3 class="tool-title">Artush TripMoney Converter</h3>
         <div class="tool-badges">
           <span class="badge badge-platform">Android App</span>
           <span class="badge badge-free">Free</span>
         </div>
       </div>
     </div>
+    <p class="tool-purpose">
+      <strong>What it's for:</strong> Converting foreign prices and cryptocurrencies instantly while traveling — even without mobile data — by typing or simply pointing your phone camera at a price tag.
+    </p>
     <p class="tool-desc">
-      Modern travel currency and cryptocurrency converter built with Kotlin and Jetpack Compose, designed for fast offline conversions and real-world travel budgeting.
+      Modern travel currency and cryptocurrency converter built with Kotlin and Jetpack Compose, featuring offline cached rates, historical charts, and real exchange-office tracking.
     </p>
     <ul class="tool-features">
       <li>Offline ECB fiat rates + 9 major cryptocurrencies &amp; historical charts</li>
@@ -166,12 +175,13 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
       <li>Custom exchange-office rate logger with automatic margin calculation</li>
     </ul>
     <div class="tool-actions">
-      <a href="https://github.com/Artushfoto/Artush-TripMoney-Converter" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-primary">GitHub &amp; APK ↗</a>
+      <span class="tool-status-note">Product page coming soon</span>
+      <a href="mailto:support@artushfoto.eu?subject=Artush%20TripMoney%20Converter" class="tool-btn tool-btn-secondary">Contact Support</a>
     </div>
   </article>
 
   <!-- 6. Artush Time Tracker -->
-  <article class="tool-card" data-category="productivity">
+  <article id="artush-time-tracker" class="tool-card" data-category="productivity">
     <div class="tool-card-top">
       <img src="/assets/icons/artush-time-tracker.svg" alt="Artush Time Tracker icon" class="tool-icon" width="56" height="56">
       <div class="tool-title-wrap">
@@ -184,8 +194,11 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
         </div>
       </div>
     </div>
+    <p class="tool-purpose">
+      <strong>What it's for:</strong> Tracking billable hours, freelance projects, and focus sessions completely offline, then generating clean PDF/Excel timesheets and client billing summaries in one click.
+    </p>
     <p class="tool-desc">
-      Fast, 100% offline desktop time tracker and billing generator for freelancers and contractors. Track hours, analyze billable work, and export client-ready reports in seconds.
+      Fast, 100% offline desktop time tracker and billing generator for freelancers, photographers, and contractors who want total data privacy without monthly SaaS fees.
     </p>
     <ul class="tool-features">
       <li>Pomodoro focus timer, global hotkeys &amp; live system tray badges</li>
@@ -194,8 +207,7 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
     </ul>
     <div class="tool-actions">
       <a href="https://timetracker.artushfoto.eu" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-primary">Visit Website ↗</a>
-      <a href="https://github.com/Artushfoto/ArtushTime-Tracker/releases/latest" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-green">Download</a>
-      <a href="https://github.com/Artushfoto/ArtushTIMEtracker" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-secondary">GitHub</a>
+      <a href="https://timetracker.artushfoto.eu/#links--downloads" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-green">Download</a>
     </div>
   </article>
 

@@ -1,17 +1,17 @@
-# Artush Travel, Photo & Microstock Tools
+# Artush Travel, Photo & Microstock Tools (`_WEB`)
 
 Official software portal hosted at **[software.artushfoto.eu](https://software.artushfoto.eu)** — a central hub for privacy-first desktop, mobile, and browser tools created by [Artushfoto](https://artushfoto.eu).
 
 ## Featured Projects
 
-| Tool | Category | Platform | Links |
+| Tool | Category | Platform | Product Link |
 | :--- | :--- | :--- | :--- |
-| **ArtushVision AI** | Microstock & Photo | Windows (64-bit) | [Website](https://vision.artushfoto.eu) · [GitHub](https://github.com/Artushfoto/ArtushVision-AI) |
-| **Alamy Supertagger & CSV Autofill** | Microstock & Photo | Chrome / Edge / Brave | [Chrome Web Store](https://chromewebstore.google.com/detail/alamy-supertagger-csv-aut/jfdfhcpmfeamolnbibjdoehepbopihlm) · [Guide](https://vision.artushfoto.eu/docs/alamy-supertagger.html) · [GitHub](https://github.com/Artushfoto/ALAMY_supertagger) |
-| **ArtushMug Bridge** | Microstock & Photo | Windows Desktop | [GitHub](https://github.com/Artushfoto/ArtushMug-Bridge) |
-| **Artush GPX Tracker** | Travel & Mobile | Android | [Website](https://tracker.artushfoto.eu) · [Google Play](https://play.google.com/apps/testing/com.artush.gpxtracker) · [GitHub](https://github.com/Artushfoto/ArtushGPXTracker_CODE) |
-| **Artush TripMoney Converter** | Travel & Mobile | Android | [GitHub](https://github.com/Artushfoto/Artush-TripMoney-Converter) |
-| **Artush Time Tracker** | Productivity | Windows & Linux | [Website](https://timetracker.artushfoto.eu) · [Download](https://github.com/Artushfoto/ArtushTime-Tracker/releases/latest) · [GitHub](https://github.com/Artushfoto/ArtushTIMEtracker) |
+| **ArtushVision AI** | Microstock & Photo | Windows (64-bit) | [vision.artushfoto.eu](https://vision.artushfoto.eu) |
+| **Alamy Supertagger & CSV Autofill** | Microstock & Photo | Chrome / Edge / Brave | [Chrome Web Store](https://chromewebstore.google.com/detail/alamy-supertagger-csv-aut/jfdfhcpmfeamolnbibjdoehepbopihlm) |
+| **ArtushMug Bridge** | Microstock & Photo | Windows Desktop | Product page coming soon |
+| **Artush GPX Tracker** | Travel & Mobile | Android | [tracker.artushfoto.eu](https://tracker.artushfoto.eu) |
+| **Artush TripMoney Converter** | Travel & Mobile | Android | Product page coming soon |
+| **Artush Time Tracker** | Productivity | Windows & Linux | [timetracker.artushfoto.eu](https://timetracker.artushfoto.eu) |
 
 ## Deployment (GitHub Pages)
 
