@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="avBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B2545"/>
+    </linearGradient>
+    <linearGradient id="avAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0969DA"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#avBg)"/>
+  <circle cx="256" cy="256" r="142" fill="none" stroke="url(#avAccent)" stroke-width="22"/>
+  <circle cx="256" cy="256" r="76" fill="none" stroke="#E0F2FE" stroke-width="14" opacity="0.9"/>
+  <circle cx="256" cy="256" r="28" fill="url(#avAccent)"/>
+  <path d="M256 64 L270 102 L242 102 Z" fill="#38BDF8"/>
+  <path d="M256 448 L270 410 L242 410 Z" fill="#38BDF8"/>
+  <path d="M64 256 L102 242 L102 270 Z" fill="#38BDF8"/>
+  <path d="M448 256 L410 242 L410 270 Z" fill="#38BDF8"/>
+  <path d="M362 114 L372 138 L396 148 L372 158 L362 182 L352 158 L328 148 L352 138 Z" fill="#2EA44F"/>
+</svg>

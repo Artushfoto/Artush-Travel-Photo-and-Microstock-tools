@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% if page.noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
+
+    <meta name="application-name" content="Artush Software">
+    <meta name="apple-mobile-web-app-title" content="Artush Software">
+
+    {% seo %}
+    {% if page.url == "/" or page.url == "/index.html" %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "Artush Travel, Photo & Microstock Tools",
+          "alternateName": ["Artush Software", "Artushfoto Software"],
+          "url": "https://software.artushfoto.eu/"
+        },
+        {
+          "@type": "ItemList",
+          "name": "Artushfoto Software Suite",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "ArtushVision AI",
+              "url": "https://vision.artushfoto.eu/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Alamy Supertagger & CSV Autofill",
+              "url": "https://chromewebstore.google.com/detail/alamy-supertagger-csv-aut/jfdfhcpmfeamolnbibjdoehepbopihlm"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "ArtushMug Bridge",
+              "url": "https://github.com/Artushfoto/ArtushMug-Bridge"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Artush GPX Tracker",
+              "url": "https://tracker.artushfoto.eu/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Artush TripMoney Converter",
+              "url": "https://github.com/Artushfoto/Artush-TripMoney-Converter"
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "name": "Artush Time Tracker",
+              "url": "https://timetracker.artushfoto.eu/"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+    {% endif %}
+
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.css" media="print" onload="this.media='all'">
+  </head>
+  <body>
+    <nav class="av-topnav" aria-label="Primary navigation">
+      <div class="av-topnav-inner">
+        <a href="/" class="av-brand">Artush Software</a>
+        <div class="av-nav-links">
+          <a href="#tools">Tools</a>
+          <a href="#workflow">Workflow</a>
+          <a href="#philosophy">Why Artush</a>
+          <a href="https://artushfoto.eu" target="_blank" rel="noopener noreferrer">Portfolio ↗</a>
+        </div>
+        <div class="av-nav-cta">
+          <a href="https://github.com/Artushfoto" target="_blank" rel="noopener noreferrer" class="av-nav-btn av-nav-btn-gh">GitHub</a>
+          <a href="https://vision.artushfoto.eu" target="_blank" rel="noopener noreferrer" class="av-nav-btn av-nav-btn-dl">ArtushVision AI</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container-lg px-3 my-4 markdown-body hub-main">
+      {{ content }}
+    </main>
+
+    <footer class="hub-footer">
+      <div class="hub-footer-inner">
+        <div class="hub-footer-brand">
+          <strong>Artush Travel, Photo &amp; Microstock Tools</strong>
+          <span>Privacy-first software crafted by <a href="https://artushfoto.eu" target="_blank" rel="noopener noreferrer">Artushfoto</a>.</span>
+        </div>
+        <div class="hub-footer-links">
+          <a href="https://vision.artushfoto.eu" target="_blank" rel="noopener noreferrer">ArtushVision AI</a>
+          <a href="https://tracker.artushfoto.eu" target="_blank" rel="noopener noreferrer">GPX Tracker</a>
+          <a href="https://timetracker.artushfoto.eu" target="_blank" rel="noopener noreferrer">Time Tracker</a>
+          <a href="https://github.com/Artushfoto" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="mailto:support@artushfoto.eu">Support</a>
+        </div>
+      </div>
+    </footer>
+
+    <script defer src="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.js"></script>
+    <script>
+      window.loadAnalyticsAfterConsent = function() {
+        if (window.analyticsLoaded) return;
+        window.analyticsLoaded = true;
+
+        var gtagScript = document.createElement('script');
+        gtagScript.async = true;
+        gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-KCZWMGZFJ5';
+        document.head.appendChild(gtagScript);
+
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function(){ dataLayer.push(arguments); };
+        gtag('js', new Date());
+        gtag('config', 'G-KCZWMGZFJ5');
+      };
+
+      window.addEventListener("load", function() {
+        if (document.cookie.indexOf('cookieconsent_status=allow') !== -1) {
+          window.loadAnalyticsAfterConsent();
+        }
+        if (window.cookieconsent) {
+          window.cookieconsent.initialise({
+            "palette": {
+              "popup": { "background": "#24292f", "text": "#ffffff" },
+              "button": { "background": "#2ea44f", "text": "#ffffff" }
+            },
+            "theme": "classic",
+            "position": "bottom",
+            "type": "opt-in",
+            "content": {
+              "message": "This website uses cookies to ensure you get the best experience and to measure traffic.",
+              "dismiss": "Decline",
+              "allow": "Allow cookies",
+              "link": "Learn more",
+              "href": "https://vision.artushfoto.eu/docs/legal-terms.html"
+            },
+            onStatusChange: function() {
+              if (this.hasConsented()) {
+                window.loadAnalyticsAfterConsent();
+              }
+            }
+          });
+        }
+      });
+    </script>
+  </body>
+</html>

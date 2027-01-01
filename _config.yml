@@ -1,0 +1,34 @@
+# --- _config.yml ---
+# Artush Travel, Photo & Microstock Tools - Software Hub
+title: "Artush Software | Travel, Photo & Microstock Tools"
+name: "Artush Software"
+description: "Privacy-first desktop, mobile, and browser tools for photographers, microstock contributors, travelers, and freelancers by Artushfoto."
+lang: en
+url: "https://software.artushfoto.eu"
+baseurl: ""
+
+markdown: kramdown
+highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/
+  - .github/
+  - README.md
+
+google_analytics: "G-KCZWMGZFJ5"
+
+twitter:
+  card: summary_large_image
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"

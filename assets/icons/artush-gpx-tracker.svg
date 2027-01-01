@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Pozadí: Moderní tmavý gradient s jemným modro-zeleným nádechem -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    
+    <!-- Akcentní barva: Zářivá fotograficko-mapová zelená / modrá -->
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+
+  <!-- Zaoblené pozadí ikony (standard pro Android adaptive ikony) -->
+  <rect width="512" height="512" rx="110" fill="url(#bgGrad)" />
+
+  <!-- Mapový špendlík (Pin) v pozadí -->
+  <path d="M256 96c-53 0-96 43-96 96 0 72 96 176 96 176s96-104 96-176c0-53-43-96-96-96z" 
+        fill="#334155" opacity="0.6" />
+
+  <!-- Tělo fotoaparátu -->
+  <path d="M136 184h240c17.6 0 32 14.4 32 32v152c0 17.6-14.4 32-32 32H136c-17.6 0-32-14.4-32-32V216c0-17.6 14.4-32 32-32z" 
+        fill="#1E293B" stroke="url(#accentGrad)" stroke-width="14" stroke-linejoin="round" />
+
+  <!-- Horní výstupek fotoaparátu (blesk/snímač) -->
+  <path d="M192 184l16-32h128l16 32H192z" 
+        fill="#1E293B" stroke="url(#accentGrad)" stroke-width="12" stroke-linejoin="round" />
+
+  <!-- Objektiv fotoaparátu stylizovaný jako GPS radar / lokace -->
+  <circle cx="256" cy="292" r="54" fill="#0F172A" stroke="url(#accentGrad)" stroke-width="12" />
+  
+  <!-- Střed objektivu / zaměřovací kříž -->
+  <circle cx="256" cy="292" r="18" fill="url(#accentGrad)" />
+
+  <!-- Malý GPS špendlík zakomponovaný v pravém horním rohu objektivu -->
+  <path d="M360 130c-22 0-40 18-40 40 0 30 40 70 40 70s40-40 40-70c0-22-18-40-40-40z" 
+        fill="url(#accentGrad)" />
+  <circle cx="360" cy="170" r="12" fill="#0F172A" />
+</svg>

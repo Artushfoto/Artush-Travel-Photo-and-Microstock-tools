@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Hlavní pozadí: moderní cestovní oceánský gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="52%" stop-color="#0369A1"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+
+    <!-- Zlatý gradient pro středovou minci -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="55%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <!-- Gradient pro horní šipku -->
+    <linearGradient id="arrowTopGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+
+    <!-- Gradient pro spodní šipku -->
+    <linearGradient id="arrowBottomGrad" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+
+    <!-- Jemný stín pod prvky -->
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+
+  <!-- Zaoblené pozadí ikony (squircle) -->
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bgGrad)"/>
+
+  <!-- Jemná dekorativní záře v levém horním rohu -->
+  <circle cx="136" cy="128" r="170" fill="#38BDF8" opacity="0.14"/>
+
+  <!-- Stylizovaná zeměkoule na pozadí (cestování) -->
+  <g stroke="#E0F2FE" stroke-width="5" fill="none" opacity="0.22">
+    <circle cx="256" cy="256" r="158"/>
+    <ellipse cx="256" cy="256" rx="78" ry="158"/>
+    <line x1="98" y1="256" x2="414" y2="256"/>
+    <path d="M 118 184 Q 256 218 394 184"/>
+    <path d="M 118 328 Q 256 294 394 328"/>
+  </g>
+
+  <!-- Obousměrné směnné šipky tvořící kruh kolem středu -->
+  <g filter="url(#softShadow)">
+    <!-- Horní šipka (po směru hodinových ručiček) -->
+    <path d="M 135.7 212.2 A 128 128 0 0 1 360.9 182.6"
+          fill="none"
+          stroke="url(#arrowTopGrad)"
+          stroke-width="26"
+          stroke-linecap="round"/>
+    <path d="M 377.0 205.5 L 376.9 156.7 L 331.1 188.9 Z"
+          fill="#FFFFFF"
+          stroke="#FFFFFF"
+          stroke-width="6"
+          stroke-linejoin="round"/>
+
+    <!-- Spodní šipka (středově souměrná, po směru hodinových ručiček) -->
+    <path d="M 376.3 299.8 A 128 128 0 0 1 151.1 329.4"
+          fill="none"
+          stroke="url(#arrowBottomGrad)"
+          stroke-width="26"
+          stroke-linecap="round"/>
+    <path d="M 135.0 306.5 L 135.1 355.3 L 180.9 323.1 Z"
+          fill="#E0F2FE"
+          stroke="#E0F2FE"
+          stroke-width="6"
+          stroke-linejoin="round"/>
+
+    <!-- Centrální zlatá mince -->
+    <circle cx="256" cy="256" r="76" fill="url(#goldGrad)"/>
+    <circle cx="256" cy="256" r="62" fill="none" stroke="#FEF08A" stroke-width="4" opacity="0.75"/>
+
+    <!-- Výrazný znak dolaru ($) uvnitř mince -->
+    <g fill="none" stroke="#0F172A" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="256" y1="204" x2="256" y2="308" stroke-width="11"/>
+      <path d="M 282 232 C 282 214 230 214 230 235 C 230 256 284 254 284 277 C 284 298 228 298 228 280"
+            stroke-width="14"/>
+    </g>
+  </g>
+</svg>
