@@ -10,7 +10,7 @@ Official software portal hosted at **[software.artushfoto.eu](https://software.a
 | **Alamy Supertagger & CSV Autofill** | Microstock & Photo | Chrome / Edge / Brave | [Product Page](https://vision.artushfoto.eu/docs/alamy-supertagger.html) · [Chrome Web Store](https://chromewebstore.google.com/detail/alamy-supertagger-csv-aut/jfdfhcpmfeamolnbibjdoehepbopihlm) |
 | **ArtushMug Bridge** | Microstock & Photo | Windows Desktop | [mugbridge.artushfoto.eu](https://mugbridge.artushfoto.eu) |
 | **Artush GPX Tracker** | Travel & Mobile | Android | [gpxtracker.artushfoto.eu](https://gpxtracker.artushfoto.eu) |
-| **Artush TripMoney Converter** | Travel & Mobile | Android | Product page coming soon |
+| **Artush TripMoney Converter** | Travel & Mobile | Android | [tripmoney.artushfoto.eu](https://tripmoney.artushfoto.eu) |
 | **Artush Time Tracker** | Productivity | Windows & Linux | [timetracker.artushfoto.eu](https://timetracker.artushfoto.eu) · [Microsoft Store](https://apps.microsoft.com/detail/9PNNZ2XVM7KS) |
 
 ## Deployment (GitHub Pages)

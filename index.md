@@ -158,7 +158,9 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
     <div class="tool-card-top">
       <img src="/assets/icons/artush-tripmoney.svg" alt="Artush TripMoney Converter icon" class="tool-icon" width="56" height="56">
       <div class="tool-title-wrap">
-        <h3 class="tool-title">Artush TripMoney Converter</h3>
+        <h3 class="tool-title">
+          <a href="https://tripmoney.artushfoto.eu" target="_blank" rel="noopener noreferrer">Artush TripMoney Converter</a>
+        </h3>
         <div class="tool-badges">
           <span class="badge badge-platform">Android App</span>
           <span class="badge badge-free">Free</span>
@@ -177,8 +179,8 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
       <li>Custom exchange-office rate logger with automatic margin calculation</li>
     </ul>
     <div class="tool-actions">
-      <span class="tool-status-note">Product page coming soon</span>
-      <a href="mailto:support@artushfoto.eu?subject=Artush%20TripMoney%20Converter" class="tool-btn tool-btn-secondary">Contact Support</a>
+      <a href="https://tripmoney.artushfoto.eu" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-primary">Visit Website ↗</a>
+      <a href="mailto:support@artushfoto.eu?subject=Artush%20TripMoney%20Converter" class="tool-btn tool-btn-secondary">Support</a>
     </div>
   </article>
 
