@@ -32,7 +32,7 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
   <!-- 1. ArtushVision AI -->
   <article id="artushvision-ai" class="tool-card is-featured" data-category="microstock">
     <div class="tool-card-top">
-      <img src="/assets/icons/artushvision-ai.svg" alt="ArtushVision AI icon" class="tool-icon" width="56" height="56">
+      <img src="/assets/icons/artushvision-ai.png" alt="ArtushVision AI icon" class="tool-icon" width="56" height="56">
       <div class="tool-title-wrap">
         <h3 class="tool-title">
           <a href="https://vision.artushfoto.eu" target="_blank" rel="noopener noreferrer">ArtushVision AI</a>
@@ -94,7 +94,7 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
   <!-- 3. ArtushMug Bridge -->
   <article id="artushmug-bridge" class="tool-card" data-category="microstock">
     <div class="tool-card-top">
-      <img src="/assets/icons/artushmug-bridge.svg" alt="ArtushMug Bridge icon" class="tool-icon" width="56" height="56">
+      <img src="/assets/icons/artushmug-bridge.png" alt="ArtushMug Bridge icon" class="tool-icon" width="56" height="56">
       <div class="tool-title-wrap">
         <h3 class="tool-title">
           <a href="https://mugbridge.artushfoto.eu" target="_blank" rel="noopener noreferrer">ArtushMug Bridge</a>
