@@ -128,7 +128,7 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
       <img src="/assets/icons/artush-gpx-tracker.svg" alt="Artush GPX Tracker icon" class="tool-icon" width="56" height="56">
       <div class="tool-title-wrap">
         <h3 class="tool-title">
-          <a href="https://tracker.artushfoto.eu" target="_blank" rel="noopener noreferrer">Artush GPX Tracker</a>
+          <a href="https://gpxtracker.artushfoto.eu" target="_blank" rel="noopener noreferrer">Artush GPX Tracker</a>
         </h3>
         <div class="tool-badges">
           <span class="badge badge-platform">Android App</span>
@@ -148,7 +148,7 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
       <li>AMOLED millisecond Clock screen for instant camera clock calibration</li>
     </ul>
     <div class="tool-actions">
-      <a href="https://tracker.artushfoto.eu" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-primary">Visit Website ↗</a>
+      <a href="https://gpxtracker.artushfoto.eu" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-primary">Visit Website ↗</a>
       <a href="https://play.google.com/apps/testing/com.artush.gpxtracker" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-green">Google Play</a>
     </div>
   </article>

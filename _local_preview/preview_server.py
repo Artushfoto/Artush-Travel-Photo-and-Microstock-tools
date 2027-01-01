@@ -155,7 +155,7 @@ def render_md_page(md_path: Path) -> bytes:
         </div>
         <div class="hub-footer-links">
           <a href="https://vision.artushfoto.eu" target="_blank" rel="noopener noreferrer">ArtushVision AI</a>
-          <a href="https://tracker.artushfoto.eu" target="_blank" rel="noopener noreferrer">GPX Tracker</a>
+          <a href="https://gpxtracker.artushfoto.eu" target="_blank" rel="noopener noreferrer">GPX Tracker</a>
           <a href="https://timetracker.artushfoto.eu" target="_blank" rel="noopener noreferrer">Time Tracker</a>
           <a href="https://artushfoto.eu" target="_blank" rel="noopener noreferrer">Portfolio</a>
           <a href="mailto:support@artushfoto.eu">Support</a>
