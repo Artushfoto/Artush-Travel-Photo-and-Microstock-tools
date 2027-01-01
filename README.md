@@ -11,7 +11,7 @@ Official software portal hosted at **[software.artushfoto.eu](https://software.a
 | **ArtushMug Bridge** | Microstock & Photo | Windows Desktop | Product page coming soon |
 | **Artush GPX Tracker** | Travel & Mobile | Android | [tracker.artushfoto.eu](https://tracker.artushfoto.eu) |
 | **Artush TripMoney Converter** | Travel & Mobile | Android | Product page coming soon |
-| **Artush Time Tracker** | Productivity | Windows & Linux | [timetracker.artushfoto.eu](https://timetracker.artushfoto.eu) |
+| **Artush Time Tracker** | Productivity | Windows & Linux | [timetracker.artushfoto.eu](https://timetracker.artushfoto.eu) · [Microsoft Store](https://apps.microsoft.com/detail/9PNNZ2XVM7KS) |
 
 ## Deployment (GitHub Pages)
 

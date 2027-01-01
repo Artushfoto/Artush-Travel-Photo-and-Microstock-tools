@@ -207,7 +207,8 @@ description: "Official software hub for Artushfoto: AI microstock metadata works
     </ul>
     <div class="tool-actions">
       <a href="https://timetracker.artushfoto.eu" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-primary">Visit Website ↗</a>
-      <a href="https://timetracker.artushfoto.eu/#links--downloads" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-green">Download</a>
+      <a href="https://apps.microsoft.com/detail/9PNNZ2XVM7KS" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-green">Microsoft Store</a>
+      <a href="https://timetracker.artushfoto.eu/#links--downloads" target="_blank" rel="noopener noreferrer" class="tool-btn tool-btn-secondary">Download</a>
     </div>
   </article>
 
